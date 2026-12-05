@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="100%" role="img" aria-label="Circuit diagram of the 4-Wheel ESP32 Pick-and-Place Arm Robot with L298N motor drivers and 3 servo motors">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="currentColor" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="var(--danger, #e53935)" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="var(--accent, #1e88e5)" />
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="var(--warning, #f57c00)" />
+    </marker>
+  </defs>
+
+  
+  <text x="460" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">ESP32 4WD Pick-and-Place Arm Robot — Hardware Schematic</text>
+
+  
+  <rect x="25" y="55" width="180" height="88" rx="8" fill="var(--danger, #e53935)" fill-opacity="0.1" stroke="var(--danger, #e53935)" stroke-width="2" />
+  <text x="115" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">3S LiPo Battery</text>
+  <text x="115" y="102" text-anchor="middle" font-size="12" fill="currentColor">11.1V – 12.6V DC</text>
+  <text x="193" y="90" text-anchor="end" font-size="12" font-weight="bold" fill="var(--danger, #e53935)">+12V</text>
+  <text x="193" y="128" text-anchor="end" font-size="12" font-weight="bold" fill="currentColor">GND (-)</text>
+
+  
+  <rect x="275" y="55" width="250" height="295" rx="8" fill="var(--accent, #1e88e5)" fill-opacity="0.1" stroke="var(--accent, #1e88e5)" stroke-width="2" />
+  <text x="400" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">L298N H-Bridge Driver(s)</text>
+  <text x="400" y="98" text-anchor="middle" font-size="12" fill="currentColor">(4-Channel Drive + 5V Regulator)</text>
+
+  
+  <text x="287" y="122" text-anchor="start" font-size="12" font-weight="bold" fill="var(--danger, #e53935)">12V IN</text>
+  <text x="287" y="142" text-anchor="start" font-size="12" font-weight="bold" fill="currentColor">GND</text>
+  <line x1="285" y1="154" x2="515" y2="154" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="4,3" />
+  <text x="287" y="182" text-anchor="start" font-size="12" fill="currentColor">OUT A → Front-Left</text>
+  <text x="287" y="222" text-anchor="start" font-size="12" fill="currentColor">OUT B → Front-Right</text>
+  <text x="287" y="262" text-anchor="start" font-size="12" fill="currentColor">OUT C → Back-Left</text>
+  <text x="287" y="302" text-anchor="start" font-size="12" fill="currentColor">OUT D → Back-Right</text>
+
+  
+  <text x="513" y="122" text-anchor="end" font-size="12" font-weight="bold" fill="var(--danger, #e53935)">5V OUT</text>
+  <text x="513" y="142" text-anchor="end" font-size="12" font-weight="bold" fill="currentColor">GND</text>
+  <line x1="285" y1="154" x2="515" y2="154" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="4,3" />
+  <text x="513" y="182" text-anchor="end" font-size="12" fill="currentColor">FL1 / FL2</text>
+  <text x="513" y="222" text-anchor="end" font-size="12" fill="currentColor">FR1 / FR2</text>
+  <text x="513" y="262" text-anchor="end" font-size="12" fill="currentColor">BL1 / BL2</text>
+  <text x="513" y="302" text-anchor="end" font-size="12" fill="currentColor">BR1 / BR2</text>
+  <text x="400" y="336" text-anchor="middle" font-size="11" fill="currentColor">[ENA &amp; ENB Jumpers Installed = Full Speed]</text>
+
+  
+  <rect x="25" y="165" width="180" height="42" rx="6" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.6" />
+  <text x="115" y="191" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Front-Left DC Motor</text>
+
+  <rect x="25" y="215" width="180" height="42" rx="6" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.6" />
+  <text x="115" y="241" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Front-Right DC Motor</text>
+
+  <rect x="25" y="265" width="180" height="42" rx="6" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.6" />
+  <text x="115" y="291" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Back-Left DC Motor</text>
+
+  <rect x="25" y="315" width="180" height="42" rx="6" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.6" />
+  <text x="115" y="341" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Back-Right DC Motor</text>
+
+  
+  <rect x="635" y="55" width="260" height="315" rx="8" fill="var(--success, #2e7d32)" fill-opacity="0.1" stroke="var(--success, #2e7d32)" stroke-width="2" />
+  <text x="765" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">ESP32 DevKit V1</text>
+  <text x="765" y="98" text-anchor="middle" font-size="12" fill="currentColor">(Dabble BLE Wireless Receiver)</text>
+
+  
+  <text x="647" y="122" text-anchor="start" font-size="12" font-weight="bold" fill="var(--danger, #e53935)">VIN (5V)</text>
+  <text x="647" y="142" text-anchor="start" font-size="12" font-weight="bold" fill="currentColor">GND</text>
+  <line x1="645" y1="154" x2="885" y2="154" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="4,3" />
+  <text x="647" y="182" text-anchor="start" font-size="12" fill="currentColor">GPIO 14, 27</text>
+  <text x="647" y="222" text-anchor="start" font-size="12" fill="currentColor">GPIO 26, 25</text>
+  <text x="647" y="262" text-anchor="start" font-size="12" fill="currentColor">GPIO 33, 32</text>
+  <text x="647" y="302" text-anchor="start" font-size="12" fill="currentColor">GPIO 13, 12</text>
+
+  
+  <line x1="645" y1="320" x2="885" y2="320" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="4,3" />
+  <text x="665" y="344" text-anchor="start" font-size="12" font-weight="bold" fill="var(--warning, #f57c00)">GPIO 4</text>
+  <text x="765" y="344" text-anchor="middle" font-size="12" font-weight="bold" fill="var(--warning, #f57c00)">GPIO 5</text>
+  <text x="865" y="344" text-anchor="end" font-size="12" font-weight="bold" fill="var(--warning, #f57c00)">GPIO 18</text>
+  <text x="765" y="362" text-anchor="middle" font-size="11" fill="currentColor">50Hz Servo PWM Signals</text>
+
+  
+  
+  <rect x="275" y="445" width="185" height="95" rx="8" fill="var(--warning, #f57c00)" fill-opacity="0.1" stroke="var(--warning, #f57c00)" stroke-width="2" />
+  <text x="367" y="472" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Base Servo 1 (Left)</text>
+  <text x="367" y="492" text-anchor="middle" font-size="12" fill="currentColor">Lifts Cardboard Arm</text>
+  <text x="367" y="514" text-anchor="middle" font-size="11" fill="var(--danger, #e53935)">5V + GND + Signal (GPIO 4)</text>
+
+  
+  <rect x="490" y="445" width="185" height="95" rx="8" fill="var(--warning, #f57c00)" fill-opacity="0.1" stroke="var(--warning, #f57c00)" stroke-width="2" />
+  <text x="582" y="472" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Base Servo 2 (Right)</text>
+  <text x="582" y="492" text-anchor="middle" font-size="12" fill="currentColor">Synchronized Arm Lift</text>
+  <text x="582" y="514" text-anchor="middle" font-size="11" fill="var(--danger, #e53935)">5V + GND + Signal (GPIO 5)</text>
+
+  
+  <rect x="705" y="445" width="190" height="95" rx="8" fill="var(--warning, #f57c00)" fill-opacity="0.1" stroke="var(--warning, #f57c00)" stroke-width="2" />
+  <text x="800" y="472" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Gripper Servo</text>
+  <text x="800" y="492" text-anchor="middle" font-size="12" fill="currentColor">Drives 3D-Printed Gears</text>
+  <text x="800" y="514" text-anchor="middle" font-size="11" fill="var(--danger, #e53935)">5V + GND + Signal (GPIO 18)</text>
+
+  
+  
+  <line x1="205" y1="86" x2="270" y2="118" stroke="var(--danger, #e53935)" stroke-width="2" marker-end="url(#arr-red)" />
+  <line x1="205" y1="124" x2="270" y2="138" stroke="currentColor" stroke-width="2" marker-end="url(#arr)" />
+
+  
+  <line x1="275" y1="186" x2="210" y2="186" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="275" y1="236" x2="210" y2="236" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="275" y1="286" x2="210" y2="286" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="275" y1="336" x2="210" y2="336" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr)" />
+
+  
+  <line x1="525" y1="118" x2="630" y2="118" stroke="var(--danger, #e53935)" stroke-width="2.2" marker-end="url(#arr-red)" />
+  <text x="580" y="112" text-anchor="middle" font-size="11" font-weight="bold" fill="var(--danger, #e53935)">5V Rail</text>
+  <line x1="525" y1="138" x2="630" y2="138" stroke="currentColor" stroke-width="2" marker-end="url(#arr)" />
+  <text x="580" y="151" text-anchor="middle" font-size="11" fill="currentColor">Common GND</text>
+
+  
+  <path d="M 555 118 L 555 405 L 320 405 L 320 440" fill="none" stroke="var(--danger, #e53935)" stroke-width="1.8" marker-end="url(#arr-red)" />
+  <path d="M 555 405 L 535 405 L 535 440" fill="none" stroke="var(--danger, #e53935)" stroke-width="1.8" marker-end="url(#arr-red)" />
+  <path d="M 555 405 L 750 405 L 750 440" fill="none" stroke="var(--danger, #e53935)" stroke-width="1.8" marker-end="url(#arr-red)" />
+  <text x="435" y="398" text-anchor="middle" font-size="11" font-weight="bold" fill="var(--danger, #e53935)">5V Power Bus to Servos</text>
+
+  
+  <line x1="635" y1="178" x2="530" y2="178" stroke="var(--accent, #1e88e5)" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <line x1="635" y1="218" x2="530" y2="218" stroke="var(--accent, #1e88e5)" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <line x1="635" y1="258" x2="530" y2="258" stroke="var(--accent, #1e88e5)" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <line x1="635" y1="298" x2="530" y2="298" stroke="var(--accent, #1e88e5)" stroke-width="1.8" marker-end="url(#arr-blue)" />
+
+  
+  <path d="M 675 370 L 675 422 L 415 422 L 415 440" fill="none" stroke="var(--warning, #f57c00)" stroke-width="2" marker-end="url(#arr-orange)" />
+  <path d="M 765 370 L 765 422 L 625 422 L 625 440" fill="none" stroke="var(--warning, #f57c00)" stroke-width="2" marker-end="url(#arr-orange)" />
+  <path d="M 845 370 L 845 440" fill="none" stroke="var(--warning, #f57c00)" stroke-width="2" marker-end="url(#arr-orange)" />
+
+  
+  <line x1="30" y1="585" x2="60" y2="585" stroke="var(--danger, #e53935)" stroke-width="2.5" />
+  <text x="68" y="589" font-size="12" fill="currentColor">12V / 5V Power Supply</text>
+
+  <line x1="230" y1="585" x2="260" y2="585" stroke="var(--accent, #1e88e5)" stroke-width="2.5" />
+  <text x="268" y="589" font-size="12" fill="currentColor">8-Pin H-Bridge Logic</text>
+
+  <line x1="425" y1="585" x2="455" y2="585" stroke="var(--warning, #f57c00)" stroke-width="2.5" />
+  <text x="463" y="589" font-size="12" fill="currentColor">Servo PWM Control</text>
+
+  <line x1="615" y1="585" x2="645" y2="585" stroke="currentColor" stroke-width="2.5" />
+  <text x="653" y="589" font-size="12" fill="currentColor">Motor Outputs &amp; Common GND</text>
+</svg>

@@ -1,0 +1,23 @@
+# Arduino IDE / arduino-cli build artifacts
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+*.d
+*.o
+*.a
+*.lst
+*.sym
+
+# PlatformIO
+.pio/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+*~

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="100%" role="img" aria-label="Hardware schematic of the Robo Regulate 4WD ESP32 Pick-and-Place Robotic Manipulator">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; fill: #475569; }
+      .box-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .box-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .pin { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #1e293b; }
+      .pin-bold { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 700; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+  </defs>
+
+  <!-- Crisp standalone background for Light & Dark theme compatibility -->
+  <rect x="0" y="0" width="960" height="660" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="480" y="32" text-anchor="middle" class="title">Robo Regulate — 4WD Pick-and-Place Robot Hardware Schematic</text>
+  <text x="480" y="50" text-anchor="middle" class="subtitle">ESP32 DevKit V1 (Dabble BLE) • L298N 4-Channel Drive + Onboard 7805 5V Regulator • Dual-Servo Arm &amp; Spur-Gear Gripper</text>
+
+  <!-- ==================== 3S LiPo Battery ==================== -->
+  <rect x="28" y="72" width="190" height="94" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <text x="123" y="96" text-anchor="middle" class="box-title">3S LiPo Battery</text>
+  <text x="123" y="114" text-anchor="middle" class="box-sub">11.1V – 12.6V DC</text>
+  <text x="206" y="138" text-anchor="end" class="pin-bold" fill="#dc2626">+12V</text>
+  <text x="206" y="158" text-anchor="end" class="pin-bold" fill="#334155">GND (-)</text>
+
+  <!-- ==================== 4WD DC Gear Motors ==================== -->
+  <rect x="28" y="188" width="190" height="42" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+  <text x="123" y="207" text-anchor="middle" class="box-title" style="font-size:12.5px">Front-Left DC Motor</text>
+  <text x="123" y="222" text-anchor="middle" class="box-sub">12V BO / Gear (150–300 RPM)</text>
+
+  <rect x="28" y="240" width="190" height="42" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+  <text x="123" y="259" text-anchor="middle" class="box-title" style="font-size:12.5px">Front-Right DC Motor</text>
+  <text x="123" y="274" text-anchor="middle" class="box-sub">12V BO / Gear (150–300 RPM)</text>
+
+  <rect x="28" y="292" width="190" height="42" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+  <text x="123" y="311" text-anchor="middle" class="box-title" style="font-size:12.5px">Back-Left DC Motor</text>
+  <text x="123" y="326" text-anchor="middle" class="box-sub">12V BO / Gear (150–300 RPM)</text>
+
+  <rect x="28" y="344" width="190" height="42" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+  <text x="123" y="363" text-anchor="middle" class="box-title" style="font-size:12.5px">Back-Right DC Motor</text>
+  <text x="123" y="378" text-anchor="middle" class="box-sub">12V BO / Gear (150–300 RPM)</text>
+
+  <!-- ==================== L298N H-Bridge Driver(s) ==================== -->
+  <rect x="290" y="72" width="260" height="324" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="420" y="96" text-anchor="middle" class="box-title">L298N H-Bridge Driver(s)</text>
+  <text x="420" y="113" text-anchor="middle" class="box-sub">4-Channel Drive + Onboard 7805 5V Reg</text>
+
+  <text x="302" y="138" text-anchor="start" class="pin-bold" fill="#dc2626">12V IN</text>
+  <text x="302" y="158" text-anchor="start" class="pin-bold" fill="#334155">GND</text>
+  <text x="538" y="138" text-anchor="end" class="pin-bold" fill="#dc2626">5V OUT (7805)</text>
+  <text x="538" y="158" text-anchor="end" class="pin-bold" fill="#334155">GND</text>
+
+  <rect x="306" y="168" width="228" height="20" rx="4" fill="#dbeafe" />
+  <text x="420" y="182" text-anchor="middle" class="box-sub" style="font-size:10.5px; font-weight:600; fill:#1e40af;">ENA &amp; ENB Jumpers Installed (Full Torque)</text>
+
+  <text x="302" y="213" text-anchor="start" class="pin">OUT A → Front-Left</text>
+  <text x="302" y="265" text-anchor="start" class="pin">OUT B → Front-Right</text>
+  <text x="302" y="317" text-anchor="start" class="pin">OUT C → Back-Left</text>
+  <text x="302" y="369" text-anchor="start" class="pin">OUT D → Back-Right</text>
+
+  <text x="538" y="213" text-anchor="end" class="pin">FL1 / FL2</text>
+  <text x="538" y="265" text-anchor="end" class="pin">FR1 / FR2</text>
+  <text x="538" y="317" text-anchor="end" class="pin">BL1 / BL2</text>
+  <text x="538" y="369" text-anchor="end" class="pin">BR1 / BR2</text>
+
+  <!-- ==================== ESP32 DevKit V1 ==================== -->
+  <rect x="665" y="72" width="267" height="368" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2" />
+  <text x="798" y="96" text-anchor="middle" class="box-title">ESP32 DevKit V1</text>
+  <text x="798" y="113" text-anchor="middle" class="box-sub">Dabble BLE Receiver ("ESP32-BOT")</text>
+
+  <text x="677" y="138" text-anchor="start" class="pin-bold" fill="#dc2626">VIN (5V)</text>
+  <text x="677" y="158" text-anchor="start" class="pin-bold" fill="#334155">GND</text>
+  <line x1="675" y1="170" x2="922" y2="170" stroke="#86efac" stroke-dasharray="4,3" />
+
+  <text x="677" y="213" text-anchor="start" class="pin">GPIO 14, GPIO 27 (FL)</text>
+  <text x="677" y="265" text-anchor="start" class="pin">GPIO 26, GPIO 25 (FR)</text>
+  <text x="677" y="317" text-anchor="start" class="pin">GPIO 33, GPIO 32 (BL)</text>
+  <text x="677" y="369" text-anchor="start" class="pin">GPIO 13, GPIO 12 (BR)</text>
+
+  <line x1="675" y1="388" x2="922" y2="388" stroke="#86efac" stroke-dasharray="4,3" />
+  <text x="710" y="412" text-anchor="middle" class="pin-bold" fill="#d97706">GPIO 4</text>
+  <text x="798" y="412" text-anchor="middle" class="pin-bold" fill="#d97706">GPIO 5</text>
+  <text x="886" y="412" text-anchor="middle" class="pin-bold" fill="#d97706">GPIO 18</text>
+  <text x="798" y="430" text-anchor="middle" class="box-sub" style="font-size:10.5px;">50Hz Servo PWM Signal Outputs</text>
+
+  <!-- ==================== 3 Servo Motors ==================== -->
+  <rect x="290" y="508" width="195" height="94" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+  <text x="387" y="534" text-anchor="middle" class="box-title">Base Servo 1 (Left)</text>
+  <text x="387" y="553" text-anchor="middle" class="box-sub">Corrugated Arm Joint</text>
+  <text x="387" y="576" text-anchor="middle" class="pin-bold" fill="#b45309">5V + GND + GPIO 4</text>
+
+  <rect x="510" y="508" width="195" height="94" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+  <text x="607" y="534" text-anchor="middle" class="box-title">Base Servo 2 (Right)</text>
+  <text x="607" y="553" text-anchor="middle" class="box-sub">Opposing Sync Lift</text>
+  <text x="607" y="576" text-anchor="middle" class="pin-bold" fill="#b45309">5V + GND + GPIO 5</text>
+
+  <rect x="730" y="508" width="202" height="94" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+  <text x="831" y="534" text-anchor="middle" class="box-title">Gripper Servo</text>
+  <text x="831" y="553" text-anchor="middle" class="box-sub">3D-Printed Spur-Gear Pinion</text>
+  <text x="831" y="576" text-anchor="middle" class="pin-bold" fill="#b45309">5V + GND + GPIO 18</text>
+
+  <!-- ==================== Connections ==================== -->
+  <!-- Battery -> L298N (12V & GND) -->
+  <line x1="218" y1="134" x2="284" y2="134" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)" />
+  <line x1="218" y1="154" x2="284" y2="154" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)" />
+
+  <!-- L298N -> 4 DC Gear Motors -->
+  <line x1="290" y1="209" x2="224" y2="209" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-dark)" />
+  <line x1="290" y1="261" x2="224" y2="261" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-dark)" />
+  <line x1="290" y1="313" x2="224" y2="313" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-dark)" />
+  <line x1="290" y1="365" x2="224" y2="365" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-dark)" />
+
+  <!-- L298N 7805 5V OUT & Common GND -> ESP32 -->
+  <line x1="550" y1="134" x2="659" y2="134" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)" />
+  <text x="607" y="126" text-anchor="middle" class="label" fill="#dc2626">5V Power Bus</text>
+
+  <line x1="550" y1="154" x2="659" y2="154" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)" />
+  <text x="607" y="168" text-anchor="middle" class="label" fill="#334155">Common GND</text>
+
+  <!-- 5V Bus & Common GND Junctions down to Servos -->
+  <circle cx="576" cy="134" r="3.5" fill="#dc2626" />
+  <path d="M 576 134 L 576 456 L 335 456 L 335 502" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)" />
+  <path d="M 576 456 L 555 456 L 555 502" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)" />
+  <path d="M 576 456 L 775 456 L 775 502" fill="none" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)" />
+  <text x="445" y="450" text-anchor="middle" class="label" fill="#dc2626">5V VCC Rail to Servos</text>
+
+  <circle cx="596" cy="154" r="3.5" fill="#334155" />
+  <path d="M 596 154 L 596 470 L 360 470 L 360 502" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)" />
+  <path d="M 596 470 L 580 470 L 580 502" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)" />
+  <path d="M 596 470 L 800 470 L 800 502" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-dark)" />
+  <text x="455" y="467" text-anchor="middle" class="label" fill="#334155">Common GND Bus</text>
+
+  <!-- ESP32 8-Pin H-Bridge Logic -> L298N -->
+  <line x1="665" y1="209" x2="556" y2="209" stroke="#2563eb" stroke-width="1.9" marker-end="url(#arr-blue)" />
+  <line x1="665" y1="261" x2="556" y2="261" stroke="#2563eb" stroke-width="1.9" marker-end="url(#arr-blue)" />
+  <line x1="665" y1="313" x2="556" y2="313" stroke="#2563eb" stroke-width="1.9" marker-end="url(#arr-blue)" />
+  <line x1="665" y1="365" x2="556" y2="365" stroke="#2563eb" stroke-width="1.9" marker-end="url(#arr-blue)" />
+
+  <!-- ESP32 50Hz PWM Signals -> Servos -->
+  <path d="M 710 440 L 710 484 L 440 484 L 440 502" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arr-orange)" />
+  <path d="M 798 440 L 798 492 L 660 492 L 660 502" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arr-orange)" />
+  <path d="M 886 440 L 886 502" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arr-orange)" />
+
+  <!-- ==================== Legend ==================== -->
+  <rect x="28" y="616" width="904" height="30" rx="6" fill="#e2e8f0" />
+  <line x1="48" y1="631" x2="78" y2="631" stroke="#dc2626" stroke-width="2.5" />
+  <text x="86" y="635" class="box-sub">12V / 5V Power Supply</text>
+
+  <line x1="250" y1="631" x2="280" y2="631" stroke="#2563eb" stroke-width="2.5" />
+  <text x="288" y="635" class="box-sub">8-Pin H-Bridge Direction Logic</text>
+
+  <line x1="488" y1="631" x2="518" y2="631" stroke="#d97706" stroke-width="2.5" />
+  <text x="526" y="635" class="box-sub">50Hz Servo PWM Control</text>
+
+  <line x1="700" y1="631" x2="730" y2="631" stroke="#334155" stroke-width="2.5" />
+  <text x="738" y="635" class="box-sub">Motor Outputs &amp; Common GND</text>
+</svg>
